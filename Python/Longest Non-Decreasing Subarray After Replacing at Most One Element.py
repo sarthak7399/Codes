@@ -7,6 +7,8 @@
 # Replacing nums[3] = 1 with 3 gives the array [1, 2, 3, 3, 2].
 # The longest non-decreasing subarray is [1, 2, 3, 3], which has a length of 4.
 
+from typing import List
+
 class Solution:
     def longestSubarray(self, nums: List[int]) -> int:
         n = len(nums)
