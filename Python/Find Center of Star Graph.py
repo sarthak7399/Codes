@@ -8,11 +8,20 @@
 from typing import List
 class Solution:
     def findCenter(self, edges: List[List[int]]) -> int:
-        counts=[]
+        # Store nodes encountered so far
+        counts = []
+
+        # Traverse each edge
         for e in edges:
+
+            # If the first node has already appeared, it is the centre
             if e[0] in counts:
                 return e[0]
+
+            # If the second node has already appeared, it is the centre
             if e[1] in counts:
                 return e[1]
+
+            # Add both nodes to the list of encountered nodes
             counts.append(e[0])
-            counts.append(e[1])   
+            counts.append(e[1]) 
